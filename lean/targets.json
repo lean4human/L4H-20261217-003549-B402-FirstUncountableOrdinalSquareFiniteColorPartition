@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-003549-B402-FirstUncountableOrdinalSquareFiniteColorPartition",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "8dbc2521fa6cadb8a9a4855e33498b59fc726b7d24ffdf3e62b7faebd1e60303",
+      "source": {
+        "revision": "5ad1436cec2d9a1246062ff34d4e5fbf229078f0",
+        "path": "README.md",
+        "sha256": "85edf6b7f4298d0e6f33047d2bf26a68e41f512355d12d9ee80a8c554a4cc9cd",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Item 7.84, PDF page 8, right-hand page near the top, asking about every finite number of additional triangle colors.",
+        "prior_credit": "The one-color case follows from inclusion of the target ordinal as an initial segment. Erdős and Hajnal’s 1971 Theorem 5 gives the two-color case in ZFC. Baumgartner’s 1989 partition-ordinal theorem under Martin’s axiom for aleph-one dense sets yields the relation for every finite palette by the finite multicolor Ramsey theorem.\n一色情形由目标序数是原序数的初始段直接得到。埃尔德什与豪伊瑙尔 1971 年论文的定理 5 给出 ZFC 下的两色情形。鲍姆加特纳 1989 年的定理在对阿列夫一多个稠密集的马丁公理下给出划分序数性质，再用有限多色 Ramsey 定理即可推出任意有限种颜色的结论。"
+      },
+      "reading": {
+        "en": {
+          "statement": "Is it true that for every finite $k<\\omega$,\n$$\n\\omega_1^2 \\longrightarrow\n\\bigl(\\omega_1\\cdot\\omega,\\underbrace{3,\\ldots,3}_{k\\ \\mathrm{entries}}\\bigr)^2_{k+1}.\n$$\n\nIn other words, color the unordered pairs of distinct elements of $\\omega_1^2$ with colors $0,1,\\ldots,k$. Must there be either a subset of order type $\\omega_1\\cdot\\omega$ whose pairs all have color $0$, or three distinct elements whose three pairs all have the same color $i$ for some $1\\le i\\le k$?",
+          "title": "Erdős’s ordinal partition question on the square of the first uncountable ordinal",
+          "value": "The formulation fixes the ordinal order type in color zero and the triangle condition in each additional color. It lets a proof or counterexample answer the unrestricted finite-color question."
+        },
+        "zh": {
+          "statement": "对每个有限的 $k<\\omega$，下列关系是否成立？\n$$\n\\omega_1^2 \\longrightarrow\n\\bigl(\\omega_1\\cdot\\omega,\\underbrace{3,\\ldots,3}_{k\\ \\mathrm{entries}}\\bigr)^2_{k+1}.\n$$\n\n具体来说，用 $0,1,\\ldots,k$ 这些颜色给 $\\omega_1^2$ 中由不同元素组成的无序对染色。是否必有一个序型为 $\\omega_1\\cdot\\omega$ 的子集，其中所有无序对都染成 $0$ 色，或者有三个不同元素，其三个无序对都染成同一个颜色 $i$，其中 $1\\le i\\le k$？",
+          "title": "埃尔德什关于第一不可数序数平方的序数划分问题",
+          "value": "形式化固定了零色子集的序型以及每个附加颜色的三角形条件。对该命题给出证明或反例，都能回答任意有限种颜色的原问题。"
+        }
+      }
+    }
+  }
 }
